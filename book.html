@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get a Quote | SS Pool Contractor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            water: {
+              light: '#E0F7FA',
+              DEFAULT: '#26C6DA',
+              dark: '#006064',
+            },
+            accent: '#FF7043' // Orange
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body { font-family: 'Montserrat', sans-serif; background-color: #f8fafc; }
+    
+    /* Input Styling */
+    .form-input {
+      background-color: #f9fafb;
+      border: 1px solid #e5e7eb;
+      transition: all 0.3s ease;
+    }
+    .form-input:focus {
+      border-color: #26C6DA;
+      background-color: #fff;
+      box-shadow: 0 0 0 4px rgba(38, 198, 218, 0.1);
+      outline: none;
+    }
+  </style>
+</head>
+
+<body class="text-gray-700">
+
+  <nav class="bg-white shadow-sm py-4 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <a href="index.html" class="flex items-center gap-2 text-water-dark font-black text-2xl tracking-tighter">
+        <i class="fas fa-swimmer text-water"></i> SS<span class="text-water">POOLS</span>
+      </a>
+      
+      <a href="index.html" class="flex items-center gap-2 text-gray-600 font-bold hover:text-water transition">
+        <i class="fas fa-arrow-left"></i> Back to Home
+      </a>
+    </div>
+  </nav>
+
+  <div class="min-h-screen relative py-12 px-4 sm:px-6 lg:px-8 bg-water-light/30">
+    
+    <div class="absolute top-0 left-0 w-full h-64 bg-gradient-to-r from-water to-blue-500 -z-10"></div>
+    <div class="absolute top-40 right-10 w-64 h-64 bg-accent/10 rounded-full blur-3xl -z-10"></div>
+
+    <div class="max-w-6xl mx-auto mt-10">
+      
+      <div class="text-center mb-12 text-white">
+        <h1 class="text-4xl md:text-5xl font-black mb-4">Let's Build Your Dream Pool</h1>
+        <p class="text-lg opacity-90 max-w-2xl mx-auto">Fill out the form below for a free consultation and site visit estimate.</p>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-2xl overflow-hidden grid md:grid-cols-5">
+        
+        <div class="md:col-span-2 bg-gray-900 text-white p-10 flex flex-col justify-between relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-40 h-40 bg-water rounded-full opacity-20 -mr-10 -mt-10 blur-xl"></div>
+          
+          <div>
+            <h3 class="text-2xl font-bold mb-6 text-water">Contact Info</h3>
+            <div class="space-y-6">
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-water"><i class="fas fa-phone"></i></div>
+                <div>
+                  <p class="text-xs text-gray-400 uppercase">Phone</p>
+                  <p class="font-bold">+91 99831 52888</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-water"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <p class="text-xs text-gray-400 uppercase">Email</p>
+                  <p class="font-bold">info@sspools.com</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-water"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <p class="text-xs text-gray-400 uppercase">Location</p>
+                  <p class="font-bold">Sanganer, Jaipur, Rajasthan</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-12">
+            <h4 class="font-bold mb-4 text-accent">What happens next?</h4>
+            <ul class="space-y-4 text-sm text-gray-300">
+              <li class="flex gap-3">
+                <span class="bg-gray-800 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold">1</span>
+                We review your requirements.
+              </li>
+              <li class="flex gap-3">
+                <span class="bg-gray-800 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold">2</span>
+                Our engineer calls you within 24 hours.
+              </li>
+              <li class="flex gap-3">
+                <span class="bg-gray-800 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold">3</span>
+                Free site visit & design discussion.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 p-10">
+          <h2 class="text-3xl font-bold text-gray-900 mb-6">Get a Free Quote</h2>
+          
+          <form class="space-y-6">
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-sm font-bold text-gray-700 mb-2">Your Name</label>
+                <input type="text" class="w-full form-input rounded-xl px-4 py-3" placeholder="John Doe">
+              </div>
+              <div>
+                <label class="block text-sm font-bold text-gray-700 mb-2">Phone Number</label>
+                <input type="tel" class="w-full form-input rounded-xl px-4 py-3" placeholder="+91">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold text-gray-700 mb-2">Email Address</label>
+              <input type="email" class="w-full form-input rounded-xl px-4 py-3" placeholder="john@example.com">
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <label class="block text-sm font-bold text-gray-700 mb-2">Service Type</label>
+                <select class="w-full form-input rounded-xl px-4 py-3 text-gray-600">
+                  <option>New Pool Construction</option>
+                  <option>Pool Renovation</option>
+                  <option>Maintenance (AMC)</option>
+                  <option>Jacuzzi / Spa</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-bold text-gray-700 mb-2">Approx. Budget</label>
+                <select class="w-full form-input rounded-xl px-4 py-3 text-gray-600">
+                  <option>₹5 Lakh - ₹10 Lakh</option>
+                  <option>₹10 Lakh - ₹20 Lakh</option>
+                  <option>₹20 Lakh +</option>
+                  <option>Not Sure / Discuss Later</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-sm font-bold text-gray-700 mb-2">Message / Requirements</label>
+              <textarea rows="4" class="w-full form-input rounded-xl px-4 py-3" placeholder="Tell us about your plot size, location, or specific design ideas..."></textarea>
+            </div>
+
+            <button type="button" onclick="alert('Thanks! We will contact you soon.')" class="w-full bg-accent hover:bg-orange-600 text-white font-bold py-4 rounded-xl shadow-lg shadow-orange-200 transition transform hover:-translate-y-1">
+              Submit Request
+            </button>
+            
+            <p class="text-xs text-center text-gray-400 mt-4">
+              By submitting this form, you agree to our privacy policy.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center py-6 text-gray-500 text-sm">
+    &copy; 2026 SS Pool Contractor. Designed by Bhupendra Singh Nirwan @b4_banna_16 
+  </footer>
+
+</body>
+</html>
